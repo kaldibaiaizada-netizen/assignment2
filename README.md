@@ -31,7 +31,7 @@ Or open the project in **IntelliJ IDEA** and run `src/Main.java`.
 ## Screenshots
 Program execution output:
 
-![Program Output](docs/screenshots/output.png)
+![Program Output](run-output.png)
 
 ## Reflection
 In this assignment, I practiced organizing a multi-class Java project into a clean hierarchy with an abstract base class (`Vehicle`)
